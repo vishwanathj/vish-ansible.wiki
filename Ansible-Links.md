@@ -1,0 +1,1 @@
+http://jensd.be/587/linux/tips-tricks-for-ansible
