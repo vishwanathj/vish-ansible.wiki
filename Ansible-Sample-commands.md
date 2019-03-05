@@ -1,0 +1,1 @@
+1. ansible all --inventory=10.10.10.5, -m ping --extra-vars "ansible_user=root ansible_password=default@admin"
