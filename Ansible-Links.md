@@ -1,5 +1,7 @@
 http://jensd.be/587/linux/tips-tricks-for-ansible
 
+https://www.ansible.com/blog/how-i-switched-from-docker-compose-to-pure-ansible
+
 Ansible Link    
 https://network-automation.github.io/linklight/
 
