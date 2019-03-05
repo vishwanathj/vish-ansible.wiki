@@ -4,6 +4,8 @@ https://www.ansible.com/blog/how-i-switched-from-docker-compose-to-pure-ansible
 
 https://serverfault.com/questions/691080/how-to-fetch-multiple-files-from-remote-machine-to-local-with-ansible
 
+http://www.mydailytutorials.com/how-to-copy-files-and-directories-in-ansible-using-copy-and-fetch-modules/
+
 Ansible Link    
 https://network-automation.github.io/linklight/
 
