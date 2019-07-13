@@ -8,6 +8,7 @@ http://www.mydailytutorials.com/how-to-copy-files-and-directories-in-ansible-usi
 
 Ansible Link    
 https://network-automation.github.io/linklight/
+https://www.digitalocean.com/community/tutorials/how-to-use-ansible-to-install-and-set-up-docker-on-ubuntu-18-04
 
 Lab URLs:
 * http://ansible.com/linklight
