@@ -21,3 +21,4 @@ https://fabian-affolter.ch/blog/the-lineinfile-module-of-ansible/
 Kubernetes related:
 - https://www.dev-eth0.de/2019/01/04/kubernetes-cluster-ansible/
 - https://www.digitalocean.com/community/tutorials/how-to-create-a-kubernetes-cluster-using-kubeadm-on-ubuntu-18-04
+- https://andrewaadland.me/2018/10/14/using-ansible-to-install-docker-ce-on-ubuntu-18-04/
